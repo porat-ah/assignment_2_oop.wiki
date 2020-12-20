@@ -110,6 +110,32 @@ cd assignment_2_oop
 * **boolean equals(Object o)** - Checks if the inputted Object is a node and if it equal to this node.
 * **String toString()** -Returns a string that contains all the data regarding this node.
 
+## Edge
+
+### Parameters :
+1.**Node src** - Node from which this edge is going.
+
+2.**Node dest** - Node to which this edge is going.
+
+3.**String info**- Info parameter , used in algorithms for marking purposes.
+
+4.**double weight** - Weight of this specific edge.
+
+5.**int tag** - Tag parameter, used in algorithms for marking purposes.
+
+### Methods:
+* **int getSrc()** - The id of the source node of this edge.
+* **getDest()** -The id of the destination node of this edge.
+* **getWeight()** -Returns the weight of this edge (positive value).
+* **String getInfo()** - Returns the remark (meta data) associated with this edge.
+* **void setInfo(String s)** -Allows changing the remark (meta data) associated with this edge.
+* **int getTag()** - Temporal data (aka color: e,g, white, gray, black) which can be used be algorithms .
+* **void setTag(int t)** - This method allows setting the "tag" value for temporal marking an edge - a common practice for marking by algorithms.
+* **boolean equals(Object o)**- Checks if the inputted Object is a node and if it equal to this node.
+* **int hashCode()** - Return the hashing of this edge .
+* **String toString()** - -Returns a string that contains all the data regarding this node.
+
+
 # The Algorithm : 
 ***
 The algorithm for moving the agents is inspired by a greedy algorithm.
