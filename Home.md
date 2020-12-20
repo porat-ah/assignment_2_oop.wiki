@@ -154,7 +154,7 @@ cd assignment_2_oop
 * **Transpose()**- Perform a transposition operation on this graph (Used in DFS and SCC algorithms) .
 * **getTranspose()** -Return True if the graph is transposed , Fasle otherwise . 
 * **node_data getNode(int key)** - Return the node_data by the node_id, if there is no such no returns null.
-* **boolean hasEdge(int src, int dest)** - Returns True if an edge exists between a node with key src and node with key dest , False otherwise. 
+* **boolean hasEdge(int src, int dest)** - Returns True if an edge exists between a node with key src and node with key dest, False otherwise. 
 * **edge_data getEdge(int src, int dest)** - Returns the data of the edge (src,dest), null if none.
 * **void addNode(node_data n)** - Adds a new node to the graph with the given node_data. Runs at O(1) time complexity . 
 * **void connect(int src, int dest, double w)** - Connect an edge between node1 and node2, with an edge with weight bigger or equal to zero.
@@ -170,7 +170,33 @@ cd assignment_2_oop
 * **boolean nodes_equals(HashMap<Integer, node_data> other, HashMap<Integer, Node_buffer> nb)** - Checks if the nodes and the edges in this graph are equal to the nodes and the edges in the other graph 
 * **int hashCode()** - Return the hashing of this graph .
 
+## Node_buffer
 
+WDGraph_DS helping subclass.
+
+### Parameters :
+
+1.**pulic Node nodef** - Represends the node itself .
+
+2.**public HashMap<Integer, Edge> edges** - Hash-map of the edges that this node has.
+
+3.**public ArrayList<Integer> neighbors**- Hash-map of the nodes that this node is connected to .
+
+### Methods:
+
+* **Node_buffer(node_data node)** - Contructor.
+* **boolean hasNi(int key)** - This function checks if the key is a neighbor of this node.
+* **void addNi(node_data n2, double dis, boolean b)** - This function adds the given node as a neighbor to the list of neighbors.
+* **edge_data removeNode(int key)** -This function removes the given node from the neighbors list.
+* **void removeNi(int key)** -This method removes a node from the graph.
+* **Integer[] getNi()** - Returns an array of all the node's neighbors node_ids.
+* **Integer[] getnNi()** - Returns an array of all the node's neighbors.
+* **int getKey()** - Returns the key (id) associated with this node.
+* **String toString()** -
+* **boolean equals(Object o)** - Checks if the inputted Object is a Node_buffer and if it equal to this Node_buffer.
+* **boolean edges_equals(HashMap<Integer, Edge> other)** - Checks if the edges in one graph and the edges in this graph are equal.
+* **boolean neighbors_equal(ArrayList<Integer> other)** -  Checks if the inputted list is equal to the collection of the keys that this node is connected to. 
+* **int hashCode()** - Return the hashing of this Node_buffer. 
 # The Algorithm : 
 ***
 The algorithm for moving the agents is inspired by a greedy algorithm.
