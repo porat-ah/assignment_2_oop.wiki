@@ -203,6 +203,72 @@ The algorithm for moving the agents is inspired by a greedy algorithm.
 we chose this algorithm because of its simplicity, his efficiency [O(n+m) (for every agent) when: n = the number of nodes | m = the number of targets]
 and because he is easy to code.
 
+## DWGraph_Algo
+
+### Parameters :
+1. **directed_weighted_graph g** - The graph on whom we will perform all the algorithms.
+
+### Methods:
+
+* **DWGraph_Algo()** - Constructor method which initializes as new WGraph_DS object the directed_weighted_graph g parameter .
+* **void init(directed_weighted_graph g)** - Method which makes the parameter this.g to point on the inputted graph g.
+* **directed_weighted_graph getGraph()** - Method which returns a pointer to the this.g graph this class is working with .
+* **directed_weighted_graph copy()** - Computes a deep copy of this weighted graph.
+* **void copyNodes(directed_weighted_graph target)** - Method hard copy the nodes from the graph contained in this class to the given target graph.
+* **node_data copyNode(node_data fromNode)** - Method hard copy the given node and returns it.
+* **void copyEdges(directed_weighted_graph target)** - Method performs a copy of the edges contained in this class graph to the given graph.
+* **boolean isConnected()** - Returns true if and only if (iff) there is a valid path from each node to each other node. NOTE: assume directional graph (all n*(n-1) ordered pairs).
+* **void DFSFromNode(node_data src)** - Method which implements the DFS algorithm and returns the time on which the algorithm finished his job.
+* **void defaultValuesForEachNode()** - Sets all the Tag's ,Info's and Parent parameters of each node to it's default value .
+* **void defaultTagAndInfoForEachNode()** - Sets all the Tag's and Info's parameters of each node to it's default value .
+** *void defaultTagForEachNode()** - Sets all the Tag parameters of each node to their default value .
+* **void defaultInfoForEachNode()** -Sets all the Info parameters of each node to their default value .
+* **void defaultWeightForEachNode()** - Sets all node's weight parameter to default value.
+* **boolean someNodeWasNotSeenByTheDFSAlgorithm()** - A boolean method that checks if there are still some nodes left untouched after running the DFS algorithm the determine the connectivity of the graph.
+* **HashMap<Integer, ArrayList<node_data>> findSCC()** - Finds all strongly connected components in the graph .
+* **void SCC_DFS(Tarjan_Node at)** - DFS for finding SCC .
+* **directed_weighted_graph dijkstraForAll(int _src)** - Performs dijkstra algorithm from a specific node for in-game purposes.
+* **double shortestPathDist(int src, int dest)** -returns the length of the shortest path between src to dest, if no such path ,returns (-1). 
+* **void setTheDistancesToInf()** - Helping method for Dijkstra(int src) method which adds new nodes to the algorithm queue dependently if its tag parameter is lower than the tag of parent summarized with the weight of the node between them and if the node is determined as valid by the previously produced BFS algorithm. Mainly exist to make Dijkstra(int src) method more readable.
+* **void setParentOfEveryNodeInGraphToDefault()** - Helper method that it used after the Dijkstra algorithm to set all the parent parameters to default value null.
+* **List<node_data> shortestPath(int src, int dest)** - Returns the the shortest path between src to dest- as an ordered List of nodes, if no such path, returns null.
+* **boolean save(String file)** - Saves this weighted (directed) graph to the given file name - in JSON format.
+* **boolean load(String file)** - This method load a graph to this graph algorithm. if the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the. The graph was not loaded the original graph should remain "as is".
+
+
+## DWGraph_Algo
+
+### Parameters :
+1. **directed_weighted_graph g** - The graph on whom we will perform all the algorithms.
+
+### Methods:
+
+* **DWGraph_Algo()** - Constructor method which initializes as new WGraph_DS object the directed_weighted_graph g parameter .
+* **void init(directed_weighted_graph g)** - Method which makes the parameter this.g to point on the inputted graph g.
+* **directed_weighted_graph getGraph()** - Method which returns a pointer to the this.g graph this class is working with .
+* **directed_weighted_graph copy()** - Computes a deep copy of this weighted graph.
+* **void copyNodes(directed_weighted_graph target)** - Method hard copy the nodes from the graph contained in this class to the given target graph.
+* **node_data copyNode(node_data fromNode)** - Method hard copy the given node and returns it.
+* **void copyEdges(directed_weighted_graph target)** - Method performs a copy of the edges contained in this class graph to the given graph.
+* **boolean isConnected()** - Returns true if and only if (iff) there is a valid path from each node to each other node. NOTE: assume directional graph (all n*(n-1) ordered pairs).
+* **void DFSFromNode(node_data src)** - Method which implements the DFS algorithm and returns the time on which the algorithm finished his job.
+* **void defaultValuesForEachNode()** - Sets all the Tag's ,Info's and Parent parameters of each node to it's default value .
+* **void defaultTagAndInfoForEachNode()** - Sets all the Tag's and Info's parameters of each node to it's default value .
+** *void defaultTagForEachNode()** - Sets all the Tag parameters of each node to their default value .
+* **void defaultInfoForEachNode()** -Sets all the Info parameters of each node to their default value .
+* **void defaultWeightForEachNode()** - Sets all node's weight parameter to default value.
+* **boolean someNodeWasNotSeenByTheDFSAlgorithm()** - A boolean method that checks if there are still some nodes left untouched after running the DFS algorithm the determine the connectivity of the graph.
+* **HashMap<Integer, ArrayList<node_data>> findSCC()** - Finds all strongly connected components in the graph .
+* **void SCC_DFS(Tarjan_Node at)** - DFS for finding SCC .
+* **directed_weighted_graph dijkstraForAll(int _src)** - Performs dijkstra algorithm from a specific node for in-game purposes.
+* **double shortestPathDist(int src, int dest)** -returns the length of the shortest path between src to dest, if no such path ,returns (-1). 
+* **void setTheDistancesToInf()** - Helping method for Dijkstra(int src) method which adds new nodes to the algorithm queue dependently if its tag parameter is lower than the tag of parent summarized with the weight of the node between them and if the node is determined as valid by the previously produced BFS algorithm. Mainly exist to make Dijkstra(int src) method more readable.
+* **void setParentOfEveryNodeInGraphToDefault()** - Helper method that it used after the Dijkstra algorithm to set all the parent parameters to default value null.
+* **List<node_data> shortestPath(int src, int dest)** - Returns the the shortest path between src to dest- as an ordered List of nodes, if no such path, returns null.
+* **boolean save(String file)** - Saves this weighted (directed) graph to the given file name - in JSON format.
+* **boolean load(String file)** - This method load a graph to this graph algorithm. if the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the. The graph was not loaded the original graph should remain "as is".
+
+
 ## pseudo-code:
 ```
 while the game is still running : 
