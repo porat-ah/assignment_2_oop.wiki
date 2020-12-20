@@ -1,6 +1,9 @@
-# OOP Course Exercise 2 :
-![](http://2.bp.blogspot.com/-LekGNf68Zko/T9WN1KlL1gI/AAAAAAAACUk/oUtWKSVOzvA/s1600/pokemon.jpg)
-# Directed-weighted graph & The pokemon catching game.
+<p align="center">
+  <img width="300" height="350" src="http://2.bp.blogspot.com/-LekGNf68Zko/T9WN1KlL1gI/AAAAAAAACUk/oUtWKSVOzvA/s1600/pokemon.jpg">
+</p>
+
+# OOP Course Exercise 2: Directed-weighted graph & Pseudo-AI pokemon catching game.
+
 # The Algorithm : 
 ***
 The algorithm for moving the agents is inspired by a greedy algorithm.
