@@ -117,7 +117,7 @@ cd assignment_2_oop
 
 2.**Node dest** - Node to which this edge is going.
 
-3.**String info**- Info parameter , used in algorithms for marking purposes.
+3.**String info**- Info parameter, used in algorithms for marking purposes.
 
 4.**double weight** - Weight of this specific edge.
 
@@ -128,12 +128,47 @@ cd assignment_2_oop
 * **getDest()** -The id of the destination node of this edge.
 * **getWeight()** -Returns the weight of this edge (positive value).
 * **String getInfo()** - Returns the remark (meta data) associated with this edge.
-* **void setInfo(String s)** -Allows changing the remark (meta data) associated with this edge.
+* **void setInfo(String s)** -Allows changing the remark (metadata) associated with this edge.
 * **int getTag()** - Temporal data (aka color: e,g, white, gray, black) which can be used be algorithms .
 * **void setTag(int t)** - This method allows setting the "tag" value for temporal marking an edge - a common practice for marking by algorithms.
 * **boolean equals(Object o)**- Checks if the inputted Object is a node and if it equal to this node.
 * **int hashCode()** - Return the hashing of this edge .
-* **String toString()** - -Returns a string that contains all the data regarding this node.
+* **String toString()** - Returns a string that contains all the data regarding this node.
+
+## DWGraph_DS
+
+### Parameters :
+
+1.**HashMap<Integer, node_data> nodes** - Hash-map which contains all the nodes in the graph.
+
+2.**HashMap<Integer, Node_buffer> nb_list** - Hash-map which contains all the buffered nodes for simplifying to edge recognition process .
+
+3.**boolean transpose** - A boolean value that tells us if the graph is transposed or not. 
+
+4.**int num_edge** - Number of edges in the graph . 
+
+5.**int mc** - Number of changes that were performed on the graph.
+
+### Methods:
+* **public DWGraph_DS()** - Constructor .
+* **Transpose()**- Perform a transposition operation on this graph (Used in DFS and SCC algorithms) .
+* **getTranspose()** -Return True if the graph is transposed , Fasle otherwise . 
+* **node_data getNode(int key)** - Return the node_data by the node_id, if there is no such no returns null.
+* **boolean hasEdge(int src, int dest)** - Returns True if an edge exists between a node with key src and node with key dest , False otherwise. 
+* **edge_data getEdge(int src, int dest)** - Returns the data of the edge (src,dest), null if none.
+* **void addNode(node_data n)** - Adds a new node to the graph with the given node_data. Runs at O(1) time complexity . 
+* **void connect(int src, int dest, double w)** - Connect an edge between node1 and node2, with an edge with weight bigger or equal to zero.
+* **Collection<node_data> getV()** -This method return a pointer (shallow copy) for a Collection representing all the nodes in the graph.
+* **Collection<edge_data> getE(int node_id)** - This method returns a pointer (shallow copy) for the collection representing all the edges getting out of the given node (all the edges starting (source) at the given node). Works at O(k) complexity, k being the collection size.
+* **node_data removeNode(int key)** - Delete the node (with the given ID) from the graph - and removes all edges which start or end at this node.
+* **edge_data removeEdge(int src, int dest)** - Delete the edge from the graph.
+* **int nodeSize()** - Return the number of vertices (nodes) in the graph.
+* **int edgeSize()** - Return the number of edges (undirected graph).
+* **int getMC()** - Return the Mode Count - for testing changes in the graph.
+* **String toString()** - Returns a string that contains all the data regarding this graph.
+* **boolean equals(Object o)** - Checks if the inputted Object is a graph and if it equal to this graph.
+* **boolean nodes_equals(HashMap<Integer, node_data> other, HashMap<Integer, Node_buffer> nb)** - Checks if the nodes and the edges in this graph are equal to the nodes and the edges in the other graph 
+* **int hashCode()** - Return the hashing of this graph .
 
 
 # The Algorithm : 
