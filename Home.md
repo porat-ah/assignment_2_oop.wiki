@@ -263,16 +263,26 @@ WDGraph_DS helping subclass.
 * **boolean save(String file)** - Saves this weighted (directed) graph to the given file name - in JSON format.
 * **boolean load(String file)** - This method load a graph to this graph algorithm. if the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the. The graph was not loaded the original graph should remain "as is".
 
-#The pseudo**-AI pokemon catching game:
-1.**SCC** – this class represents a strongly connected component of the graph
-2.**Agent** – a wrapper design pattern for CL_Agent
-3.**CL_Agent** – this class represents an agent 
-3.**Pokemon** – a wrapper design pattern for CL_pokemon
-4.**CL_pokemon** – this class represents a pokemon
-5.**Arena** – this is a multipurpose class for setting the game
-6.**MyFrame** – this class build the main frame of the game
-7.**Input frame **– this class build the input frame at the start
-8.**Output frame** – this class build the frame that shows the results of the game
+# The Pseudo-AI pokemon catching game:
+
+1.**SCC** – this class represents a strongly connected component of the graph.
+
+2.**Agent** – a wrapper design pattern for CL_Agent.
+
+3.**CL_Agent** – this class represents an agent.
+
+3.**Pokemon** – a wrapper design pattern for CL_pokemon.
+
+4.**CL_pokemon** – this class represents a pokemon.
+
+5.**Arena** – this is a multipurpose class for setting the game.
+
+6.**MyFrame** – this class builds the main frame of the game.
+
+7.**Input frame **– this class builds the input frame at the start.
+
+8.**Output frame** – this class builds the frame that shows the results of the game.
+
 ## The Algorithm : 
 ***
 The algorithm for moving the agents is inspired by a greedy algorithm.
